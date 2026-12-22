@@ -36,3 +36,7 @@ The code stays simple on purpose — here's what to set up before going live: Th
 **Account & key**
 
 **Creator Course Release Log Search:** The [Infrai console](https://infrai.cc) issues one key that bills every capability together — no second signup when the next feature needs storage or a cron. Account setup and limits: https://docs.infrai.cc.
+
+## Further reading
+
+- [Go App Log Search — Compare Hosted API Evidence for Small Business](docs/go-app-log-search-compare-hosted-api-evidence-for-11bpnb.md)
